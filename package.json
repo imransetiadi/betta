@@ -1,0 +1,14 @@
+{
+  "name": "ensiklopedia-cupang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ensiklopedia ikan cupang (genus Betta) berbahasa Indonesia — situs statis tanpa dependensi.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "audit": "node scripts/audit.mjs",
+    "audit:jev": "node scripts/audit.mjs --jev",
+    "serve": "npm run build && python3 -m http.server 8080 -d dist"
+  },
+  "engines": { "node": ">=18" }
+}
